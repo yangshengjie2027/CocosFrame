@@ -1,0 +1,16 @@
+{
+  "name": "cocosframe",
+  "version": "0.1.0",
+  "package_version": 2,
+  "type": "commonjs",
+  "description": "仅在本机为 CocosFrame 提供场景、预制体与资源操作",
+  "author": "CocosFrame contributors",
+  "license": "MIT",
+  "editor": ">=3.8.8 <3.9.0",
+  "main": "./main.js",
+  "contributions": {
+    "scene": {
+      "script": "./scene.js"
+    }
+  }
+}

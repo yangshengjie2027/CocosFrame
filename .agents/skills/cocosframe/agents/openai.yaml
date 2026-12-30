@@ -1,0 +1,4 @@
+interface:
+  display_name: "CocosFrame 小游戏开发"
+  short_description: "在 Cocos Creator 3.8.8 中从需求生成、试玩和构建小游戏"
+  default_prompt: "请用 $cocosframe 根据我的需求创建独立小游戏，验证后给出构建结果。"

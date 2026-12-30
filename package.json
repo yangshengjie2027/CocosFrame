@@ -1,0 +1,33 @@
+{
+  "name": "cocosframe",
+  "uuid": "92f21c0e-9c8d-4557-9a15-73c778cf4da3",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cocos Creator 3.8.8 小游戏框架与 Codex 开发工作流",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "cf": "node tools/cf.mjs",
+    "mcp": "node tools/mcp.mjs",
+    "setup:mcp": "node tools/setup-mcp.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node tools/cf.mjs check && npm test",
+    "typecheck": "node tools/cf.mjs typecheck",
+    "demo": "node tools/cf.mjs verify web-mobile",
+    "build": "node tools/cf.mjs build"
+  },
+  "devDependencies": {
+    "@cocos/creator-types": "3.8.8",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "playwright-core": "1.66.1",
+    "pngjs": "7.0.0",
+    "typescript": "5.9.3",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "types": ["@cocos/creator-types/engine"],
+    "target": "ES2020",
+    "moduleResolution": "node",
+    "module": "ESNext",
+    "experimentalDecorators": true,
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["../assets/**/*.ts"]
+}

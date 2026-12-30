@@ -1,0 +1,10 @@
+{
+  "id": "star-atlas",
+  "title": "点亮星图",
+  "template": "lights",
+  "theme": "midnight",
+  "size": 3,
+  "seconds": 60,
+  "seed": 42,
+  "art": {}
+}

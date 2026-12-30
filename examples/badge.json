@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Medal",
+    "type": "sprite",
+    "x": 0,
+    "y": 140,
+    "width": 150,
+    "height": 150
+  },
+  {
+    "name": "Title",
+    "type": "label",
+    "text": "本局最佳",
+    "color": "#FFE4A0",
+    "fontSize": 48,
+    "width": 540,
+    "height": 96,
+    "y": 0
+  },
+  {
+    "name": "Confirm",
+    "type": "button",
+    "text": "确定",
+    "fontSize": 34,
+    "width": 310,
+    "height": 98,
+    "y": -160
+  }
+]
