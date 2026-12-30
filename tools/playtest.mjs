@@ -4,6 +4,7 @@ import path from 'node:path';
 import { once } from 'node:events';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright-core';
+import { report } from './report.mjs';
 
 const mime = {
   '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json',
@@ -40,8 +41,8 @@ export async function playtest(url, spec, reports, { live = false } = {}) {
     args: ['--enable-unsafe-swiftshader'], headless: true,
   });
   const results = [];
+  const sizes = live ? [[860, 960]] : [[390, 844], [360, 640], [768, 1024]];
   try {
-    const sizes = live ? [[860, 960]] : [[390, 844], [360, 640], [768, 1024]];
     for (const [width, height] of sizes) {
       const viewport = { width, height };
       const page = await browser.newPage({ viewport, hasTouch: true, isMobile: true, deviceScaleFactor: 1 });
@@ -110,9 +111,10 @@ export async function playtest(url, spec, reports, { live = false } = {}) {
         throw new Error(width + '×' + height + ' 试玩失败 ' + [error.message, ...errors].join(' / ') + '，见 ' + reports);
       } finally { await page.close(); }
     }
-    return { passed: results.length, reports };
+    return { passed: results.length, reports, report: path.join(reports, 'index.html') };
   } finally {
     await browser.close();
     await writeFile(path.join(reports, 'playtest.json'), JSON.stringify(results, null, 2) + '\n');
+    await report(reports, spec, results, live, sizes.length);
   }
 }

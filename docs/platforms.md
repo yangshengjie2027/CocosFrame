@@ -74,8 +74,10 @@ douyinide get-project-windows-info -c Codex
 | `build/cocosframe/<平台>-<时间>-<随机后缀>/` | 每次成功生成的独立本地包 |
 | `reports/<平台>.json` | 最近一次构建的文件名、资源指纹、检查统计和退出状态 |
 | `reports/<平台>-*.log` | Creator 构建日志 |
-| `reports/playtest-*/` | Web 触控步骤、截图和失败记录 |
+| `reports/playtest-*/` | Web 试玩报告 index.html、结构化步骤 playtest.json、截图和失败记录 |
 | `reports/preview-*/` | Creator 预览服务的试玩记录 |
+
+每一轮浏览器试玩都会在结果目录生成可离线打开的 `index.html`，内嵌各视口截图、触控表和错误信息。失败时报告会优先展示出错的视口。分享报告前检查其中的项目内容和错误路径。
 
 每次构建读取已保存到磁盘的文件。临时副本只包含资产、引擎和项目设置、默认导入设置、TypeScript 配置以及重新生成的包信息。尚未保存的编辑、第三方构建钩子、项目扩展、原生定制和自定义构建模板不会自动带入。依赖这些内容的项目需要扩展复制清单与构建检查，或改用 Creator 自身的构建面板。
 

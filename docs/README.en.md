@@ -32,6 +32,6 @@ node tools/cf.mjs verify bytedance-mini-game --game comet
 node tools/cf.mjs verify wechatgame --game comet
 ```
 
-Outputs live under the selected project's build/cocosframe and reports directories. Native developer tools, device checks and publication are separate steps. Image generation is optional and requires an explicit CLI request. No model credentials are required to play the samples.
+Outputs live under the selected project's build/cocosframe and reports directories. Open the Web test's standalone HTML report to compare screenshots and inspect the input trace for each viewport. Native developer tools, device checks and publication are separate steps. Image generation is optional and requires an explicit CLI request. No model credentials are required to play the samples.
 
 Released under the [MIT License](../LICENSE). External tools and imported content retain their own terms.

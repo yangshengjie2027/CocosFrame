@@ -24,7 +24,7 @@ npm run check
 ```
 
 - **只想玩示例**　用 Cocos Creator **3.8.8** 打开仓库根目录，等资源导入完毕。双击 `assets/scene/Main.scene`，点击预览。
-- **想看自动试玩**　安装 Creator 和 Chrome，运行 `npm run demo`。程序构建 Web 包、触控过关、检查存档并保存截图。运行 `npm run cf -- serve` 打开本地预览地址，按 Ctrl+C 结束。
+- **想看自动试玩**　安装 Creator 和 Chrome，运行 `npm run demo`。程序构建 Web 包、触控过关、检查存档并保存截图。打开结果中 `report` 指向的单文件 HTML，切换屏幕尺寸查看截图与操作记录。想亲自试玩时，运行 `npm run cf -- serve`，在浏览器打开本机地址，按 Ctrl+C 结束服务。
 - **想让 Codex 开发**　运行 `npm run setup:mcp`，在 Codex 中打开并信任这个项目。项目级配置只写入本地 `.codex/config.toml`，已有配置会保留。也可以直接通过 [Skill](.agents/skills/cocosframe/SKILL.md) 使用命令行。
 
 `npm run check` 使用固定版本的 Creator 类型声明，无需安装编辑器、Chrome 或图像服务。Creator 路径与平台要求见[环境设置](docs/platforms.md)。
